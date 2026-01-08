@@ -1,0 +1,95 @@
+.rounds-root {
+  padding: 80px 20px;
+  min-height: 100vh;
+}
+
+/* MAIN CONTAINER */
+.golden-box {
+  max-width: 1000px;
+  margin: auto;
+  padding: 50px 40px;
+  border-radius: 22px;
+  background: rgba(14, 26, 43, 0.78);
+  border: 3px solid var(--color-accent-gold);
+  box-shadow:
+    0 0 30px rgba(201, 162, 77, 0.35),
+    inset 0 0 30px rgba(201, 162, 77, 0.15);
+}
+
+/* HEADER */
+.rounds-header {
+  margin-bottom: 50px;
+}
+
+.title {
+  text-align: center;
+  font-size: 3.2rem;
+  font-family: "Amita", serif;
+  color: var(--color-accent-gold);
+  text-shadow: 0 0 20px rgba(201, 162, 77, 0.7);
+}
+
+.journey {
+  margin-top: 35px;
+  font-size: 1.8rem;
+  color: var(--color-accent-gold);
+  text-align: left;
+}
+
+/* LAYOUT */
+.rounds-layout {
+  display: flex;
+  justify-content: center;
+}
+
+/* ROUND CARDS */
+.rounds-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 2.2rem;
+  width: 100%;
+}
+
+.round-card {
+  padding: 26px 28px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(201, 162, 77, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.round-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+.round-title {
+  font-size: 1.25rem;
+  color: var(--color-accent-gold);
+  margin-bottom: 10px;
+}
+
+.round-info {
+  line-height: 1.65;
+  opacity: 0.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .title {
+    font-size: 2.2rem;
+  }
+
+  .journey {
+    font-size: 1.4rem;
+    margin-top: 25px;
+  }
+
+  .round-title {
+    font-size: 1.1rem;
+  }
+
+  .round-card {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,405 @@
+.problems-container {
+  background-image: url('/problem-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+  position: relative;
+  padding: 2rem;
+  animation: fadeIn 0.8s ease-in;
+  width: 95%;
+  margin: 2rem auto;
+  border-radius: 20px;
+  padding-bottom: 2rem;
+  border: 4px solid rgba(201, 162, 77, 0.8);
+  background: rgba(14, 26, 43, 0.75);
+  box-shadow:
+    0 0 25px rgba(201, 162, 77, 0.4),
+    inset 0 0 25px rgba(201, 162, 77, 0.2);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.problems-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+}
+
+.problems-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  position: relative;
+  z-index: 2;
+  animation: slideInDown 0.8s ease-out;
+}
+
+@keyframes slideInDown {
+  from { transform: translateY(-50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.problems-header h2 {
+  font-size: 3rem;
+  color: var(--color-accent-gold);
+  margin-bottom: 0.5rem;
+  text-shadow: 0 0 20px rgba(201, 162, 77, 0.8);
+  animation: pulse 3s ease-in-out infinite;
+  font-family: var(--font-heading);
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 20px rgba(212, 175, 55, 0.8);
+  }
+  to {
+    /* Changed Green to a soft White glow */
+    text-shadow: 0 0 30px rgba(212, 175, 55, 1), 0 0 40px rgba(255, 255, 255, 0.5);
+  }
+}
+
+.problems-header p {
+  font-size: 1.2rem;
+  color: var(--color-text-main);
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+  animation: fadeInUp 1s ease-out 0.3s both;
+  font-family: var(--font-subheading);
+}
+
+@keyframes fadeInUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.problems-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.problem-card {
+  background: rgba(245, 245, 242, 0.1);
+  backdrop-filter: blur(15px);
+  border: 2px solid var(--color-accent-gold);
+  border-radius: 20px;
+  padding: 2rem;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  position: relative;
+  overflow: hidden;
+  opacity: 0;
+  animation: cardSlideIn 0.6s ease-out forwards;
+}
+
+@keyframes cardSlideIn {
+  from { opacity: 0; transform: translateY(30px) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.problem-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(201, 162, 77, 0.2), transparent);
+  transition: left 0.6s ease;
+}
+
+.problem-card:hover::before {
+  left: 100%;
+}
+
+.problem-card::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  /* Changed Red radial background to Beige/Gold */
+  background: radial-gradient(circle, rgba(201, 162, 77, 0.15), transparent);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s ease, height 0.6s ease;
+}
+
+.problem-card:hover::after {
+  width: 500px;
+  height: 500px;
+}
+
+.problem-card:hover {
+  transform: translateY(-15px) scale(1.03);
+  /* Changed Red glow to White glow */
+  box-shadow: 0 25px 50px rgba(201, 162, 77, 0.4), 0 0 30px rgba(255, 255, 255, 0.2);
+  border-color: #ffffff;
+  background: rgba(245, 245, 242, 0.15);
+}
+
+.problem-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.problem-header h3 {
+  color: var(--color-text-main);
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  flex: 1;
+  transition: all 0.3s ease;
+  font-family: var(--font-heading);
+}
+
+.problem-card:hover .problem-header h3 {
+  /* Changed Crimson to White */
+  color: #ffffff;
+  transform: translateX(5px);
+}
+
+.difficulty-badge {
+  padding: 0.3rem 0.8rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: var(--color-primary-bg);
+  background-color: var(--color-accent-gold);
+  margin-left: 1rem;
+  transition: all 0.3s ease;
+  animation: bounce 2s ease-in-out infinite;
+  font-family: var(--font-ui);
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+.problem-card:hover .difficulty-badge {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.problem-category {
+  color: var(--color-accent-gold);
+  font-weight: 600;
+  margin-bottom: 1rem;
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  position: relative;
+  z-index: 1;
+  transition: all 0.3s ease;
+}
+
+.problem-card:hover .problem-category {
+  color: var(--color-text-main);
+  transform: translateX(5px);
+}
+
+.problem-description {
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  font-family: var(--font-body);
+  margin-bottom: 1.5rem;
+  position: relative;
+  z-index: 1;
+  transition: color 0.3s ease;
+}
+
+.problem-card:hover .problem-description {
+  color: var(--color-text-main);
+}
+
+.problem-prizes {
+  color: var(--color-accent-gold);
+  font-weight: bold;
+  font-size: 0.9rem;
+  position: relative;
+  z-index: 1;
+  transition: all 0.3s ease;
+  font-family: var(--font-ui);
+}
+
+.problem-card:hover .problem-prizes {
+  /* Changed Crimson to Beige/Gold */
+  color: rgba(245, 245, 242, 1);
+  transform: scale(1.05);
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 2rem;
+  animation: fadeIn 0.3s ease-out;
+  backdrop-filter: blur(25px);
+}
+
+.modal-content {
+  background: rgba(14, 26, 43, 0.95);
+  border: 2px solid var(--color-accent-gold);
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 800px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  width: 100%;
+  animation: modalSlideIn 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  /* Changed Red glow to soft White glow */
+  box-shadow: 0 0 50px rgba(201, 162, 77, 0.3), 0 0 100px rgba(255, 255, 255, 0.1);
+}
+
+@keyframes modalSlideIn {
+  from { transform: scale(0.8) translateY(-50px); opacity: 0; }
+  to { transform: scale(1) translateY(0); opacity: 1; }
+}
+
+.modal-content::-webkit-scrollbar-thumb {
+  /* Changed Crimson to Beige/Gold-White gradient */
+  background: linear-gradient(to bottom, var(--color-accent-gold), rgba(245, 245, 242, 1));
+  border-radius: 10px;
+}
+
+.modal-content::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent-gold);
+}
+
+.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  color: var(--color-accent-gold);
+  font-size: 2rem;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.close-btn:hover {
+  background: rgba(201, 162, 77, 0.2);
+  transform: rotate(90deg) scale(1.2);
+  /* Changed Crimson to White */
+  color: #ffffff;
+}
+
+.modal-content h2 {
+  color: var(--color-accent-gold);
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  padding-right: 3rem;
+  animation: slideInLeft 0.5s ease-out;
+  text-shadow: 0 0 10px rgba(201, 162, 77, 0.5);
+  font-family: var(--font-heading);
+}
+
+@keyframes slideInLeft {
+  from { transform: translateX(-30px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.modal-header .category {
+  /* Changed Crimson to Beige/Gold */
+  background: var(--color-accent-gold);
+  color: #000;
+  padding: 0.5rem 1rem;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  animation: slideInLeft 0.5s ease-out 0.3s both;
+  font-family: var(--font-ui);
+}
+
+.modal-header .category:hover {
+  transform: translateY(-3px);
+  /* Changed Red shadow to Beige shadow */
+  box-shadow: 0 5px 15px rgba(201, 162, 77, 0.4);
+}
+
+.modal-section h3::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  /* Changed Crimson underline to White */
+  background: #ffffff;
+  transition: width 0.3s ease;
+}
+
+.modal-section li:hover::before {
+  /* Changed Crimson arrow to White */
+  color: #ffffff;
+  transform: translateX(3px);
+}
+
+.tech-tag {
+  /* Changed Red background to soft Beige tint */
+  background: rgba(201, 162, 77, 0.1);
+  color: var(--color-accent-gold);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  border: 1px solid var(--color-accent-gold);
+  transition: all 0.3s ease;
+  opacity: 0;
+  animation: popIn 0.4s ease-out forwards;
+  font-family: var(--font-ui);
+}
+
+.tech-tag:hover {
+  /* Changed Red hover to Gold hover */
+  background: var(--color-accent-gold);
+  transform: translateY(-3px) scale(1.1);
+  box-shadow: 0 5px 15px rgba(201, 162, 77, 0.3);
+  border-color: #ffffff;
+  color: #000;
+}
+
+.prize.gold {
+  background: linear-gradient(45deg, #ffd700, #ffed4e);
+  color: #000;
+}
+
+.prize.silver {
+  background: linear-gradient(45deg, #c0c0c0, #e8e8e8);
+  color: #000;
+}
+
+.prize.bronze {
+  background: linear-gradient(45deg, #cd7f32, #daa520);
+  color: #000;
+}

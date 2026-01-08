@@ -1,0 +1,102 @@
+.footer {
+    background-color: rgba(14, 26, 43, 0.95);
+    color: var(--color-text-main);
+    padding: 3rem 1rem 1rem;
+    border-top: 1px solid rgba(201, 162, 77, 0.2);
+    font-family: var(--font-subheading);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-section h2,
+.footer-section h3 {
+    color: var(--color-accent-gold);
+    margin-bottom: 1rem;
+    font-family: var(--font-heading);
+}
+
+.footer-section p {
+    line-height: 1.6;
+    margin-bottom: 0.5rem;
+    opacity: 0.8;
+    font-family: var(--font-body);
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-section ul li a {
+    color: var(--color-text-main);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: var(--color-accent-gold);
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.social-icon {
+    color: var(--color-text-main);
+    text-decoration: none;
+    border: 1px solid rgba(201, 162, 77, 0.4);
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.social-icon:hover {
+    background-color: var(--color-accent-gold);
+    color: var(--color-primary-bg);
+    border-color: var(--color-accent-gold);
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(201, 162, 77, 0.1);
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 2.5rem;
+        /* proper spacing between stacked sections */
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .footer-section {
+        min-width: 100%;
+        /* Full width on mobile */
+    }
+}
