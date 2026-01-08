@@ -31,7 +31,7 @@ export default function Clock() {
     <div className="container">
       <div className="card">
         <h1 className="heading">TIMER</h1>
-        <p className="description">Our grand event is setting sail on the 12th, 13th, 14th of March, 2026. Mark your calendars and join us for an adventure you won't want to miss!</p>
+        <p className="description">Our grand event is setting sail on the 16th of March, 2026. Mark your calendars and join us for an adventure you won't want to miss!</p>
         <div className="grid">
           <div className="box purple">
             <div className="number">{String(time.days).padStart(2, '0')}</div>
