@@ -35,7 +35,7 @@ const Footer = () => {
                     <h3>Contact Us</h3>
                     <p>Acropolis Institute of Technology and Research</p>
                     <p>Indore, Madhya Pradesh</p>
-                    <p>Email: aitr.acm@acropolis.in</p>
+                    <p>Email: acmaitr@acropolis.in</p>
                 </div>
             </div>
 
