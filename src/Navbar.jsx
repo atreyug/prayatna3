@@ -17,6 +17,7 @@ export default function Navbar() {
             <a href="#prizepool">Prizes</a>
             <a href="#timeline">Timeline</a>
             <a href="#ps">Tracks</a>
+            <a href="#aboutus">About Us</a>
             <a href="#faq">FAQ's</a>
           </nav>
 
