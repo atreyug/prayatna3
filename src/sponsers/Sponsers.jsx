@@ -8,6 +8,7 @@ import sponsor4 from "./assets/CodeCrafters.png";
 import sponsor5 from "./assets/hotwax-logo.png";
 import sponsor6 from "./assets/idp.png";
 import sponsor7 from "./assets/navan.jpg";
+import sponsor8 from "./assets/icelush.png";
 
 const Sponsers = () => {
     const titleSponsor = titleImg;
@@ -18,7 +19,8 @@ const Sponsers = () => {
         sponsor4,
         sponsor5,
         sponsor6,
-        sponsor7
+        sponsor7,
+        sponsor8
     ];
 
     // Array of links in the same order as images above
