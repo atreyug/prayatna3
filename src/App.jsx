@@ -10,6 +10,7 @@ import Faq from "./faq/Faq";
 import Footer from "./footer/Footer";
 import PrizePool from "./Prize/PrizePool";
 import Collab from "./collab/collaborations";
+import Aboutus from "./Aboutus/aboutus";
 
 export default function App() {
   return (
@@ -19,11 +20,12 @@ export default function App() {
       <IntroSection />
       <Clock />
       <PrizePool/>
-      <Rounds />
       <Sponsers />
+      <Rounds />
       {/* <Collab/> */}
       <Timeline />
       {/* <ProblemStatements /> */}
+      <Aboutus/>
       <Faq />
       <Footer />
     </>
