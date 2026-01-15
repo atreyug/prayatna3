@@ -1,7 +1,7 @@
 import "./Sponsers.css";
 // Import images
 import titleImg from "./Main Small logo-09-09.png";
-import sponsor1 from "./assets/Botmartz.png";
+import sponsor1 from "./assets/botmartz.png";
 import sponsor2 from "./assets/g30.png";
 import sponsor3 from "./assets/unstop.png";
 import sponsor4 from "./assets/CodeCrafters.png";
