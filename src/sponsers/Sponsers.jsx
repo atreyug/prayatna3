@@ -1,9 +1,13 @@
 import "./Sponsers.css";
 // Import images
 import titleImg from "./Main Small logo-09-09.png";
-import sponsor1 from "./Botmartz_silver.avif";
-import sponsor2 from "./g30.png";
-import sponsor3 from "./unstop.png";
+import sponsor1 from "./assets/Botmartz.png";
+import sponsor2 from "./assets/g30.png";
+import sponsor3 from "./assets/unstop.png";
+import sponsor4 from "./assets/CodeCrafters.png";
+import sponsor5 from "./assets/hotwax-logo.png";
+import sponsor6 from "./assets/idp.png";
+import sponsor7 from "./assets/navan.jpg";
 
 const Sponsers = () => {
     const titleSponsor = titleImg;
@@ -11,6 +15,21 @@ const Sponsers = () => {
         sponsor1,
         sponsor2,
         sponsor3,
+        sponsor4,
+        sponsor5,
+        sponsor6,
+        sponsor7
+    ];
+
+    // Array of links in the same order as images above
+    const sponsorLinks = [
+        "https://botmartz.com/",
+        "https://interviewbuddy.net/",
+        "https://unstop.com/",
+        "https://codecrafters.io/",
+        "https://www.hotwax.co/",
+        "https://www.idp.com/",
+        "https://navan.ai"
     ];
 
     return (
@@ -26,14 +45,18 @@ const Sponsers = () => {
                                 {/* First Set of Logos */}
                                 {sponsors.map((src, idx) => (
                                     <div key={`set1-${idx}`} className="ti-review-item">
-                                        <img src={src} alt={`Sponsor ${idx + 1}`} className="sponsor-img" />
+                                        <a href={sponsorLinks[idx]} target="_blank" rel="noopener noreferrer">
+                                            <img src={src} alt={`Sponsor ${idx + 1}`} className="sponsor-img" />
+                                        </a>
                                     </div>
                                 ))}
 
-                                {/* DUPLICATE Set of Logos (This creates the infinite loop) */}
+                                {/* DUPLICATE Set of Logos */}
                                 {sponsors.map((src, idx) => (
                                     <div key={`set2-${idx}`} className="ti-review-item">
-                                        <img src={src} alt={`Sponsor duplicate ${idx + 1}`} className="sponsor-img" />
+                                        <a href={sponsorLinks[idx]} target="_blank" rel="noopener noreferrer">
+                                            <img src={src} alt={`Sponsor duplicate ${idx + 1}`} className="sponsor-img" />
+                                        </a>
                                     </div>
                                 ))}
 

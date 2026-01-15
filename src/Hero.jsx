@@ -32,7 +32,7 @@ export default function Hero() {
         </p>
 
         <div className="hero-buttons">
-          <a href="#" className="btn btn-primary">
+          <a href="https://unstop.com/hackathons/prayatna-30-acropolis-institute-of-technology-and-research-indore-1623202" className="btn btn-primary">
             Register Now
           </a>
           <a href="https://www.instagram.com/aitr_acm/" className="btn btn-secondary">

@@ -9,9 +9,10 @@ export default function Navbar() {
         <div className="nav-pill">
 
           <nav className="nav-links">
-            <a href="#">Home</a>
+            <a href="">Home</a>
             <a href="#about">About</a>
             <a href="#sponsors">Sponsors</a>
+            <a href="#collabs">Collaborations</a>
             <a href="#rounds">Rounds</a>
             <a href="#prizepool">Prizes</a>
             <a href="#timeline">Timeline</a>

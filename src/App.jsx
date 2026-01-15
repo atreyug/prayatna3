@@ -9,6 +9,7 @@ import Clock from "./Timer/Clock";
 import Faq from "./faq/Faq";
 import Footer from "./footer/Footer";
 import PrizePool from "./Prize/PrizePool";
+import Collab from "./collab/collaborations";
 
 export default function App() {
   return (
@@ -16,12 +17,13 @@ export default function App() {
       <Navbar />
       <Hero />
       <IntroSection />
+      <Clock />
       <PrizePool/>
       <Rounds />
-      <Timeline />
       <Sponsers />
-      <ProblemStatements />
-      <Clock />
+      {/* <Collab/> */}
+      <Timeline />
+      {/* <ProblemStatements /> */}
       <Faq />
       <Footer />
     </>

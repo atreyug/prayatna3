@@ -4,7 +4,7 @@ import './Timeline.css'
 const Timeline = () => {
   const timelineEvents = [
     {
-      date: "January 10, 2026",
+      date: "January 12, 2026",
       time: "10:00 AM",
       title: "Registration Opens",
       description: "Team registration and problem statement release"

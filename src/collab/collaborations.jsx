@@ -1,0 +1,47 @@
+import "./collaborations.css";
+// Import images
+import collab1 from "./assets/ieeempsection.png";
+import collab2 from "../sponsers/assets/g30.png";
+import collab3 from "../sponsers/assets/unstop.png";
+
+const Collab = () => {
+    const collabs = [
+        collab1,
+        // collab2,
+        // collab3
+    ];
+
+    return (
+        <>
+            <div className="box1" id="collabs">
+                <h1 className="main-heading">Collaborating Student Chapters</h1>
+
+                <div className="bigboss">
+                    <section className="reviews">
+                        <div className="marquee">
+                            <div className="marquee-content">
+
+                                {/* First Set of Logos */}
+                                {collabs.map((src, idx) => (
+                                    <div key={`set1-${idx}`} className="ti-review-item">
+                                        <img src={src} alt={`Collab ${idx + 1}`} className="collab-img" />
+                                    </div>
+                                ))}
+
+                                {/* DUPLICATE Set of Logos (This creates the infinite loop) */}
+                                {collabs.map((src, idx) => (
+                                    <div key={`set2-${idx}`} className="ti-review-item">
+                                        <img src={src} alt={`collab duplicate ${idx + 1}`} className="collab-img" />
+                                    </div>
+                                ))}
+
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </>
+    );
+};
+
+export default Collab;
