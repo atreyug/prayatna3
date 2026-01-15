@@ -39,12 +39,12 @@ export default function Navbar() {
 
         <a href="#" onClick={() => setOpen(false)}>Home</a>
         <a href="#about" onClick={() => setOpen(false)}>About</a>
-        <a href="#" onClick={() => setOpen(false)}>Sponsors</a>
-        <a href="#" onClick={() => setOpen(false)}>Prizes</a>
-        <a href="#" onClick={() => setOpen(false)}>Timeline</a>
-        <a href="#" onClick={() => setOpen(false)}>Tracks</a>
-        <a href="#" onClick={() => setOpen(false)}>Brochure</a>
-        <a href="#" onClick={() => setOpen(false)}>FAQ's</a>
+        <a href="#sponsors" onClick={() => setOpen(false)}>Sponsors</a>
+        <a href="#prizepool" onClick={() => setOpen(false)}>Prizes</a>
+        <a href="#timeline" onClick={() => setOpen(false)}>Timeline</a>
+        <a href="#ps" onClick={() => setOpen(false)}>Tracks</a>
+        <a href="#rounds" onClick={() => setOpen(false)}>Rounds</a>
+        <a href="#aboutus" onClick={() => setOpen(false)}>About Us</a>
       </div>
     </>
   );
