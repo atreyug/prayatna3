@@ -10,7 +10,7 @@ import sponsor6 from "./assets/idp.png";
 import sponsor7 from "./assets/navan.jpg";
 import icelush from "./assets/icelush.png";
 import sponsor8 from "./assets/wangoes.png";
-import sponsor9 from "./assets/ieempsection.png";
+import sponsor9 from "./assets/ieeempsection.png";
 
 const Sponsers = () => {
     const titleSponsor = titleImg;
