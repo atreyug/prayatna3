@@ -8,7 +8,9 @@ import sponsor4 from "./assets/CodeCrafters.png";
 import sponsor5 from "./assets/hotwax-logo.png";
 import sponsor6 from "./assets/idp.png";
 import sponsor7 from "./assets/navan.jpg";
-import sponsor8 from "./assets/icelush.png";
+import icelush from "./assets/icelush.png";
+import sponsor8 from "./assets/wangoes.png";
+import sponsor9 from "./assets/ieempsection.png";
 
 const Sponsers = () => {
     const titleSponsor = titleImg;
@@ -20,7 +22,9 @@ const Sponsers = () => {
         sponsor5,
         sponsor6,
         sponsor7,
-        sponsor8
+        sponsor8,
+        sponsor9,
+        icelush
     ];
 
     // Array of links in the same order as images above
@@ -31,7 +35,9 @@ const Sponsers = () => {
         "https://codecrafters.io/",
         "https://www.hotwax.co/",
         "https://www.idp.com/",
-        "https://navan.ai"
+        "https://navan.ai",
+        "https://wangoes.com/",
+        "https://ieeemp.org/"
     ];
 
     return (
