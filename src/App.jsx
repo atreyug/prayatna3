@@ -22,7 +22,7 @@ export default function App() {
       <PrizePool/>
       <Sponsers />
       <Rounds />
-      {/* <Collab/> */}
+      <Collab/>
       <Timeline />
       {/* <ProblemStatements /> */}
       <Aboutus/>
