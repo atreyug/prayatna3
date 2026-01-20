@@ -43,7 +43,7 @@
     max-width: 600px;
     margin-left: auto;
     margin-right: auto;
-    font-family: var(--font-subheading);
+    font-family: var(--font-body);
 }
 
 .grid {

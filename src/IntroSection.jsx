@@ -34,24 +34,11 @@ export default function IntroSection() {
           <h2 className="intro-title">What is Prayatna 3.0?</h2>
 
           <p>
-            Acropolis Institute of Technology and Research proudly announces the
-            return of Prayatna, our signature nationwide hackathon, organized by
-            the AITR ACM and AITR ACM-W student chapters. Building on the
-            unparalleled success of its inaugural edition, Prayatna 3.0 promises
-            to be bigger, bolder, and more transformative, inviting tech
-            enthusiasts from every corner of the country to join this thrilling
-            journey of innovation. This edition raises the bar with an enhanced structure, fresh and exciting challenges, and unparalleled resources to empower participants. Prayatna 3.0 is a space where your ideas turn into solutions, teamwork sparks innovation, and real change begins.
+            Acropolis Institute of Technology and Research announces Prayatna 3.0, the third edition of its nationwide flagship hackathon, organized by the AITR ACM, ACM-W & ACM SIGAI. Designed as a high-intensity, build-focused experience, Prayatna brings together students from across the country to tackle meaningful problems through technology. With a refined structure, stronger mentorship, and an emphasis on real-world execution, Prayatna 3.0 creates an environment where ideas are tested, teams are challenged, and solutions take shape.
           </p>
 
           <p>
-            Step into a realm of limitless possibilities. Test your boundaries,
-            collaborate with the brightest minds, and craft solutions that make
-            a difference. Prayatna 3.0 is not just about coding, it is about
-            building the future, one idea at a time. This 36-hour hackathon will
-            challenge you to innovate, solve, and push the boundaries of what is
-            possible. Join us, and be part of a legacy that transforms
-            creativity into impact and dreams into reality. The future starts
-            here.
+            This 36-hour onsite hackathon is about more than writing code. It is about thinking critically, collaborating under pressure, and transforming concepts into working outcomes. Prayatna 3.0 invites innovators to push their limits, learn by doing, and create solutions with tangible impact turning ambition into action and creativity into results.
           </p>
         </div>
 

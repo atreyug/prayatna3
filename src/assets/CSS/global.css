@@ -125,7 +125,8 @@ body {
 .intro-card p {
   text-align: justify;
   text-justify: inter-word;
-  font-family: var(--font-subheading);
+  /* font-family: var(--font-subheading); */
+  font-family: var(--font-body);
   margin-bottom: 1rem;
   line-height: 1.95;
   font-size: 1.15rem;

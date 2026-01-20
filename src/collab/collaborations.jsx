@@ -1,14 +1,16 @@
 import "./collaborations.css";
 // Import images
-import collab1 from "./assets/ieeempsection.png";
-import collab2 from "./assets/pce.png";
+import collab1 from "./assets/pce.png";
+import collab2 from "./assets/xim.jpg";
 import collab3 from "./assets/pcew.png";
+import collab4 from "./assets/tulas.jpg";
 
 const Collab = () => {
     const collabs = [
         collab1,
         collab2,
-        collab3
+        collab3,
+        collab4
     ];
 
     return (

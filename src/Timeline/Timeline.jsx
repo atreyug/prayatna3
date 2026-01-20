@@ -38,7 +38,7 @@ const Timeline = () => {
   return (
     <div className="timeline-container" id="timeline">
       <div className="timeline-header">
-        <h2>Praytna 3.0 Timeline</h2>
+        <h2>Prayatna 3.0 Timeline</h2>
         <p>Your journey to innovation starts here</p>
       </div>
       

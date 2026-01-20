@@ -24,7 +24,7 @@ export default function App() {
       <Rounds />
       <Collab/>
       <Timeline />
-      {/* <ProblemStatements /> */}
+      <ProblemStatements />
       <Aboutus/>
       <Faq />
       <Footer />
