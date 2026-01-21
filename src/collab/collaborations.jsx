@@ -4,13 +4,15 @@ import collab1 from "./assets/pce.png";
 import collab2 from "./assets/xim.jpg";
 import collab3 from "./assets/pcew.png";
 import collab4 from "./assets/tulas.jpg";
+import collab5 from "./assets/bvdudet.jpg";
 
 const Collab = () => {
     const collabs = [
         collab1,
         collab2,
         collab3,
-        collab4
+        collab4,
+        collab5
     ];
 
     return (
