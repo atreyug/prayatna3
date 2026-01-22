@@ -3,8 +3,8 @@ import './ProblemStatements.css'
 
 const ProblemStatements = () => {
   // Ensure these files are placed in your 'public' folder
-  const pptxUrl = "/assets/prayatna_template.pptx"; 
-  const pdfUrl = "/assets/Prayatna3_0ProblemStatements.pdf";
+  const pptxUrl = "/prayatna_template.pptx"  
+  const pdfUrl = "/Prayatna3_0ProblemStatements.pdf";
 
   return (
     <div className="problems-container" id="ps">
