@@ -7,6 +7,7 @@ import collab4 from "./assets/tulas.jpg";
 import collab5 from "./assets/bvdudet.jpg";
 import collab6 from "./assets/sist.jpeg";
 import collab7 from "./assets/rbu.jpg";
+import collab8 from "./assets/ditu.jpg";
 
 
 const Collab = () => {
@@ -17,7 +18,8 @@ const Collab = () => {
         collab4,
         collab5,
         collab6,
-        collab7
+        collab7,
+        collab8
     ];
 
     return (
