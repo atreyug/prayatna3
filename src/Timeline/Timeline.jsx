@@ -16,7 +16,7 @@ const Timeline = () => {
       description: "Last chance to register your team"
     },
     {
-      date: "February 15, 2026",
+      date: "February 10, 2026",
       time: "9:00 AM",
       title: "Last day to submit PPT",
       description: "Follow the template provided and submit before the time"

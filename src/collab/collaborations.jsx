@@ -19,6 +19,9 @@ import collab16 from "./assets/sjce.jpg";
 import collab17 from "./assets/nmimsw.jpg";
 import collab18 from "./assets/gls.jpg";
 import collab19 from "./assets/ssgmce.jpg";
+import collab20 from "./assets/gdgaitr.png";
+import collab21 from "./assets/ioit.png";
+import collab22 from "./assets/bvducoep.png";
 
 const Collab = () => {
     const collabs = [
@@ -40,7 +43,10 @@ const Collab = () => {
         collab16,
         collab17,
         collab18,
-        collab19
+        collab19,
+        collab20,
+        collab21,
+        collab22
     ];
 
     return (
