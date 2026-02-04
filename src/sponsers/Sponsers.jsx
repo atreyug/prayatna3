@@ -40,7 +40,8 @@ const Sponsers = () => {
         "https://www.idp.com/",
         "https://navan.ai",
         "https://wangoes.com/",
-        "https://ieeemp.org/"
+        "https://ieeemp.org/",
+        "https://n8n.io/",
     ];
 
     return (
