@@ -2,6 +2,7 @@
   "name": "prayatna3",
   "private": true,
   "version": "0.0.0",
+  "homepage": "/prayatna",
   "type": "module",
   "scripts": {
     "dev": "vite",
