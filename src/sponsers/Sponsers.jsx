@@ -11,6 +11,8 @@ import sponsor7 from "./assets/navan.jpg";
 import icelush from "./assets/icelush.png";
 import sponsor8 from "./assets/wangoes.png";
 import sponsor9 from "./assets/ieeempsection.png";
+import sponsor10 from "./assets/n8n.png";
+
 
 const Sponsers = () => {
     const titleSponsor = titleImg;
@@ -24,6 +26,7 @@ const Sponsers = () => {
         sponsor7,
         sponsor8,
         sponsor9,
+        sponsor10,
         icelush
     ];
 
@@ -50,7 +53,7 @@ const Sponsers = () => {
                         <div className="marquee">
                             <div className="marquee-content">
 
-                                {/* First Set of Logos */}
+                                
                                 {sponsors.map((src, idx) => (
                                     <div key={`set1-${idx}`} className="ti-review-item">
                                         <a href={sponsorLinks[idx]} target="_blank" rel="noopener noreferrer">
@@ -59,7 +62,7 @@ const Sponsers = () => {
                                     </div>
                                 ))}
 
-                                {/* DUPLICATE Set of Logos */}
+                            
                                 {sponsors.map((src, idx) => (
                                     <div key={`set2-${idx}`} className="ti-review-item">
                                         <a href={sponsorLinks[idx]} target="_blank" rel="noopener noreferrer">
