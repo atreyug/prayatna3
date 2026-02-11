@@ -55,7 +55,7 @@ const Collab = () => {
         <>
             <div className="box1" id="collabs">
                 <h1 className="main-heading">Collaborating Student Chapters</h1>
-
+                
                 <div className="bigboss">
                     <section className="reviews">
                         <div className="marquee">
