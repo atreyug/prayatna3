@@ -24,7 +24,7 @@ import collab21 from "./assets/ioit.png";
 import collab22 from "./assets/bvducoep.png";
 import collab23 from "./assets/svvv.jpg";
 import collab24 from "./assets/oist.png";
-import collab25 from "./assets/ieeebit.jpg";
+import collab25 from "./assets/ieeebit.jpeg";
 
 
 const Collab = () => {
