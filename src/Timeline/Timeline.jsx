@@ -10,13 +10,13 @@ const Timeline = () => {
       description: "Team registration and problem statement release"
     },
     {
-      date: "February 10, 2026",
+      date: "February 20, 2026",
       time: "6:00 PM",
       title: "Registration Closes",
       description: "Last chance to register your team"
     },
     {
-      date: "February 10, 2026",
+      date: "February 20, 2026",
       time: "9:00 AM",
       title: "Last day to submit PPT",
       description: "Follow the template provided and submit before the time"
