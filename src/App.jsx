@@ -29,39 +29,6 @@ function App() {
 
   return (
     <div className="App">
-
-      {/* Pop-up Dialog Box */}
-      {isOpen && (
-        <div className="modal-overlay">
-          <div className="modal-content">
-            
-            {/* Close Button (X) */}
-            <button className="close-btn" onClick={closeModal}>
-              &times;
-            </button>
-
-            {/* Icon or Image (Optional) */}
-            <div className="modal-icon">⚠️</div>
-
-            {/* Message */}
-            <h2>Registration Issues?</h2>
-            <p>
-              If you are facing any issues while registering for <strong>Prayatna 3.0</strong>, 
-              please join this WhatsApp group for immediate support.
-            </p>
-
-            {/* Action Button */}
-            <a 
-              href={whatsappLink} 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              className="whatsapp-btn"
-            >
-              Join WhatsApp Group
-            </a>
-          </div>
-        </div>
-      )}
       <>
         <Navbar />
         <Hero />
